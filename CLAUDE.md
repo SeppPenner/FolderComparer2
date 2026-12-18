@@ -55,7 +55,7 @@ dotnet build src/FolderComparer2.sln -c Release
 dotnet test src/FolderComparer2.sln
 ```
 
-- Single target framework `net10.0-windows` in both projects, no multi-targeting.
+- Single target framework `net11.0-windows` in both projects, no multi-targeting.
   `RuntimeIdentifiers` is `win-x64`.
 - All build properties live directly in the `.csproj` files. There is **no**
   `Directory.Build.props` in this repository.
